@@ -66,7 +66,7 @@ Figure 1:
 Check out the video demo for other two comparison scenarios.
 
 ## Bibtex
-If you find our paper and code, please cite our paper as:
+If you find our paper and code useful, please cite our paper as:
 
 ```
 @inproceedings{ku2026pc,
