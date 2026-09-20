@@ -83,3 +83,6 @@ If you find our paper and code useful, please cite our paper as:
 
 ## Acknowledgement
 PC-Diffuser is greatly inspired by the following outstanding contributions to the open-source community: nuplan-devkit, Diffusion-Planner, tuplan_garage, pluto, DiT, dpm-solver.
+
+## Questions?
+Feel free to open an issue for any requests or issues you are experiencing.
