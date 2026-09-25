@@ -65,7 +65,7 @@ Figure 1:
 ![alt text](assets/figure1.png)
 Check out the video demo for other two comparison scenarios.
 
-### 4. Key folders and files ###
+### 4. Code structure ###
 1. Bulk of the safety related code lives in [Diffusion_Planner_CBF/diffusion_planner/safety](https://github.com/Eugene29/Diffusion_Planner_CBF/tree/986e675ed582783948b4d86364ffee021bbcf17f/diffusion_planner/safety) and [Diffusion_Planner_CBF/diffusion_planner/model/diffusion_utils/dpm_solver_pytorch.py](https://github.com/Eugene29/Diffusion_Planner_CBF/blob/986e675ed582783948b4d86364ffee021bbcf17f/diffusion_planner/model/diffusion_utils/dpm_solver_pytorch.py#L469)
 2. For mpc-cbf and pc-diffuser, we implemented a custom action replay tracker so that CBF's action output is not overriden by nuplan's controller. Check out [nuplan-devkit/nuplan/planning/simulation/controller/tracker/action_replay_tracker.py](https://github.com/Eugene29/nuplan-devkit/blob/335637002af3230067d3e63a16a6bbe99a5eb903/nuplan/planning/simulation/controller/tracker/action_replay_tracker.py)
 
