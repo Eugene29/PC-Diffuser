@@ -15,9 +15,7 @@
 
 PC-Diffuser is a context-aware safeguarding mechanism that evaluates collision risk using a  capsule-distance barrier function that better reflects vehicle geometry. Based on this collision risk score, a path-consistent safety filter is applied which prevents geometric distortion from the nominal trajectory, minmizing invasive distribution shift from the learned model. PC-diffuser injects these safety-consistent corrections at every denoising step, enabling iterative, context-aware safeguarding instead of post-hoc repair.
 
-<p align="center">
-    <video src="https://eugene29.github.io/PC-Diffuser_website/static/videos/main_video.mp4" controls width="600"></video>
-</p>
+https://github.com/user-attachments/assets/27ea71ae-e899-4bce-ab88-a32e00a662ab
 
 ## Getting Started
 ### 1. Download data
